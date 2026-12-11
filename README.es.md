@@ -1,10 +1,10 @@
 # Carrossel Z
 
-[![Carrossel Z](guia/assets/banner-es.jpg)](https://inematds.github.io/carrossel-z/guia/es/)
+[![Carrossel Z](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-carrossel-z/guia/es/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[Copiar el pedido y empezar](https://inematds.github.io/carrossel-z/guia/es/#comecar) · [Ver las 7 diapositivas](https://inematds.github.io/carrossel-z/guia/es/#exemplo) · [Playbook de implementación (portugués)](PLAYBOOK.md)
+[Copiar el pedido y empezar](https://linnoff88-dev.github.io/arckhe-carrossel-z/guia/es/#comecar) · [Ver las 7 diapositivas](https://linnoff88-dev.github.io/arckhe-carrossel-z/guia/es/#exemplo) · [Playbook de implementación (portugués)](PLAYBOOK.md)
 
 ## Qué es
 
@@ -14,7 +14,7 @@ Elige una idea y usa la IA para escribir un carrusel que responda a la pregunta 
 
 ## El proceso, de principio a fin
 
-1. **Tú y la IA** · **Escribe con cualquier IA.** Pega el [prompt del kit](kit/carrossel-z/PROMPT.md) en el chat, indica el tema y guarda el JSON que recibas como `roteiro.json`. Con Codex o Claude Code, usa la skill de abajo para automatizar también el renderizado.
+1. **Tú y la IA** · **Escribe con cualquier IA.** Pega el [prompt del kit](kit/arckhe-carrossel-z/PROMPT.md) en el chat, indica el tema y guarda el JSON que recibas como `roteiro.json`. Con Codex o Claude Code, usa la skill de abajo para automatizar también el renderizado.
 2. **Tú** · **Prepara las imágenes.** Si vas a incluir imágenes, guárdalas junto al guion y usa rutas relativas. El panel `evidencia` permite incorporar comparaciones o registros en texto. El caso de agendamiento incluido está identificado como una simulación.
 3. **El motor** · **Valida y genera con el motor.** Ejecuta los dos comandos de abajo desde la raíz del proyecto.
 4. **Tú** · **Revisa antes de publicar.** Lee los PNG al tamaño en que se verán en el móvil, verifica las afirmaciones y revisa el encuadre de las imágenes.
@@ -45,7 +45,7 @@ Mantén el repositorio clonado en esa ubicación. En Codex, invoca `$carrossel-z
 ## Ejecutar el ejemplo
 
 ```sh
-python3 motor/carrossel.py exemplos/exemplo-inema.json --out ./saida/exemplo-inema
+python3 motor/carrossel.py exemplos/exemplo-arckhe.json --out ./saida/exemplo-arckhe
 ```
 
-La [simulación de agendamiento](exemplos/exemplo-inema.json) muestra una confirmación en el chat, una franja horaria vacía y el resultado que el lector tendría que verificar. Las [diapositivas del ejemplo en la guía](https://inematds.github.io/carrossel-z/guia/es/#exemplo) están en portugués. El [manual](PLAYBOOK.md) describe el formato de los datos, los tres arcos editoriales y cómo revisar la entrega.
+La [simulación de agendamiento](exemplos/exemplo-arckhe.json) muestra una confirmación en el chat, una franja horaria vacía y el resultado que el lector tendría que verificar. Las [diapositivas del ejemplo en la guía](https://linnoff88-dev.github.io/arckhe-carrossel-z/guia/es/#exemplo) están en portugués. El [manual](PLAYBOOK.md) describe el formato de los datos, los tres arcos editoriales y cómo revisar la entrega.

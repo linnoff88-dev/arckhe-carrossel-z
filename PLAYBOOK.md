@@ -11,20 +11,20 @@ Tema → pedido no chat → roteiro JSON → validação → PNGs e legenda → 
 1. **Você · Baixar o kit.** Clone o repositório na pasta em que guarda seus projetos.
 
    ```sh
-   git clone https://github.com/inematds/carrossel-z.git
+   git clone https://github.com/linnoff88-dev/arckhe-carrossel-z.git
    cd carrossel-z
    ```
 
 2. **O motor · Validar e exportar o caso de exemplo.** Escolha uma pasta de saída nova para comparar com o exemplo versionado.
 
    ```sh
-   python3 motor/carrossel.py exemplos/exemplo-inema.json --validar
-   python3 motor/carrossel.py exemplos/exemplo-inema.json --out ./meu-carrossel
+   python3 motor/carrossel.py exemplos/exemplo-arckhe.json --validar
+   python3 motor/carrossel.py exemplos/exemplo-arckhe.json --out ./meu-carrossel
    ```
 
    A validação informa `Roteiro válido: 7 slides.` A exportação cria sete PNGs de 1080 × 1350 e `legenda.txt` em `meu-carrossel/`.
 
-3. **Você e a IA · Criar seu roteiro.** Abra o [pedido completo](kit/carrossel-z/PROMPT.md), preencha tema, público e fatos, e cole a mensagem no chat. Salve o JSON como `roteiro.json`. Se usar Codex ou Claude Code, siga a [instalação da skill](README.md#instalação-técnica) para fazer isso na mesma sessão.
+3. **Você e a IA · Criar seu roteiro.** Abra o [pedido completo](kit/arckhe-carrossel-z/PROMPT.md), preencha tema, público e fatos, e cole a mensagem no chat. Salve o JSON como `roteiro.json`. Se usar Codex ou Claude Code, siga a [instalação da skill](README.md#instalação-técnica) para fazer isso na mesma sessão.
 4. **Você · Conferir a entrega.** Repita a validação e a exportação com `roteiro.json` e uma pasta nova. Abra o primeiro e o último slide para verificar se a resposta fecha a pergunta. Confira fontes, enquadramento e legenda antes de publicar.
 
 ## Escolher como a história anda
@@ -41,14 +41,14 @@ Escreva primeiro a pergunta da capa e a resposta do fecho. Preencha o miolo com 
 
 ```text
 carrossel-z/
-├── kit/carrossel-z/
+├── kit/arckhe-carrossel-z/
 │   ├── PROMPT.md           Pedido completo para colar em um chat
 │   └── SKILL.md            Instruções para agentes que usam arquivos e o terminal
 ├── motor/carrossel.py      Validação do roteiro e exportação com o navegador
 ├── exemplos/
-│   ├── exemplo-inema.json  Roteiro executável do caso simulado
+│   ├── exemplo-arckhe.json  Roteiro executável do caso simulado
 │   └── assets/            Imagens usadas no roteiro de exemplo
-├── saida/exemplo-inema/   PNGs e legenda de referência
+├── saida/exemplo-arckhe/   PNGs e legenda de referência
 └── guia/                  Roadmap e exemplo nos três idiomas
 ```
 

@@ -9,7 +9,7 @@ Crie um carrossel editorial original para estas entradas. Se eu omitir uma prefe
 
 Antes de escrever, escolha um arco: revisar uma hipótese após um fato novo, mostrar um caso que leva a uma aplicação, ou explicar por camadas um comportamento reconhecível. Defina qual pergunta a capa abre e o que o leitor verá para conseguir respondê-la.
 
-Crie uma capa curta com tensão específica. Em cada slide de texto, avance um passo com uma pista, observação, explicação ou consequência. Use título curto e destaque em negrito onde ajuda a leitura. Volte ao caso para que o leitor possa conferir a resposta. Reserve o penúltimo slide para a síntese e o último para uma pergunta genuína e um destino útil, se fornecido. Para INEMA, use “grátis no inema.club, direto na internet”. Escolha a quantidade de slides pelo argumento.
+Crie uma capa curta com tensão específica. Em cada slide de texto, avance um passo com uma pista, observação, explicação ou consequência. Use título curto e destaque em negrito onde ajuda a leitura. Volte ao caso para que o leitor possa conferir a resposta. Reserve o penúltimo slide para a síntese e o último para uma pergunta genuína e um destino útil, se fornecido. Para ARCKHÉ AI, use “grátis no arckhe, direto na internet”. Escolha a quantidade de slides pelo argumento.
 
 Como ponto de partida, use títulos de até 8 palavras. Em slides com painel, prefira até 55 palavras no corpo e até 3 linhas curtas de evidência. Divida dados maiores em slides que avancem o argumento.
 

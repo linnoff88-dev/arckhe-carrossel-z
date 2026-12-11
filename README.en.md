@@ -1,10 +1,10 @@
 # Carrossel Z
 
-[![Carrossel Z](guia/assets/banner-en.jpg)](https://inematds.github.io/carrossel-z/guia/en/)
+[![Carrossel Z](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-carrossel-z/guia/en/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[Copy the request and start](https://inematds.github.io/carrossel-z/guia/en/#comecar) · [See all 7 slides](https://inematds.github.io/carrossel-z/guia/en/#exemplo) · [Implementation playbook (Portuguese)](PLAYBOOK.md)
+[Copy the request and start](https://linnoff88-dev.github.io/arckhe-carrossel-z/guia/en/#comecar) · [See all 7 slides](https://linnoff88-dev.github.io/arckhe-carrossel-z/guia/en/#exemplo) · [Implementation playbook (Portuguese)](PLAYBOOK.md)
 
 ## What it is
 
@@ -14,7 +14,7 @@ Choose an idea and use AI to write a carousel that answers the question on the c
 
 ## The process, from start to finish
 
-1. **You and AI** · **Write with any AI.** Paste the [kit prompt](kit/carrossel-z/PROMPT.md) into your chat, provide a topic, and save the returned JSON as `roteiro.json`. In Codex or Claude Code, use the skill below to automate rendering as well.
+1. **You and AI** · **Write with any AI.** Paste the [kit prompt](kit/arckhe-carrossel-z/PROMPT.md) into your chat, provide a topic, and save the returned JSON as `roteiro.json`. In Codex or Claude Code, use the skill below to automate rendering as well.
 2. **You** · **Prepare the visuals.** If you have images, save them alongside the script and use relative paths. The `evidencia` panel displays comparisons or records as text. The included scheduling case is labeled as a simulation.
 3. **The renderer** · **Validate and render with the engine.** Run both commands below from the project root.
 4. **You** · **Review before publishing.** Read the PNGs at phone screen size, verify the claims, and check how the artwork is framed.
@@ -45,7 +45,7 @@ Keep the clone in the same location. In Codex, invoke `$carrossel-z`. In Claude 
 ## Run the example
 
 ```sh
-python3 motor/carrossel.py exemplos/exemplo-inema.json --out ./saida/exemplo-inema
+python3 motor/carrossel.py exemplos/exemplo-arckhe.json --out ./saida/exemplo-arckhe
 ```
 
-The [scheduling simulation](exemplos/exemplo-inema.json) shows a chat confirmation, an empty time slot, and the result the reader would need to verify. The [example slides in the guide](https://inematds.github.io/carrossel-z/guia/en/#exemplo) are in Portuguese. The [playbook](PLAYBOOK.md) covers the data format, the three editorial arcs, and how to review the finished carousel.
+The [scheduling simulation](exemplos/exemplo-arckhe.json) shows a chat confirmation, an empty time slot, and the result the reader would need to verify. The [example slides in the guide](https://linnoff88-dev.github.io/arckhe-carrossel-z/guia/en/#exemplo) are in Portuguese. The [playbook](PLAYBOOK.md) covers the data format, the three editorial arcs, and how to review the finished carousel.

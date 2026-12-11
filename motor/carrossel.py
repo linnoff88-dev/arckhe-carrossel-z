@@ -2,7 +2,7 @@
 """carrossel-z: spec JSON -> slides PNG 1080x1350 (formato "carrossel de tese").
 
 Uso:
-  python3 motor/carrossel.py exemplos/exemplo-inema.json [--out saida/] [--so-html]
+  python3 motor/carrossel.py exemplos/exemplo-arckhe.json [--out saida/] [--so-html]
 
 Tipos de slide (campo "tipo"):
   capa    foto (opcional) em cima, manchete grande embaixo, destaque amarelo com **palavra**
